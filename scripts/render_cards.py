@@ -37,6 +37,7 @@ LINKEDIN = ("in/yash-stv", "https://www.linkedin.com/in/yash-stv/")
 EMAIL = "iyashsrivastav@gmail.com"
 # Deep-space palette. Contrast against SPACE: STAR 16.9:1, MUTED 6.8:1, GOLD 13.2:1,
 # NEBULA 7.9:1; against PANEL: STAR 15.1:1, MUTED 6.1:1; SPACE on NEBULA 7.9:1.
+# Card.text() enforces MIN_CONTRAST for every text it draws (see contrast()).
 SPACE = "#0b0f1e"   # card background, near-black navy
 PANEL = "#151b33"   # a slightly lighter panel
 STAR = "#eef1ff"    # starlight: primary text and marks
@@ -64,6 +65,19 @@ FONTS = {  # face -> (file, family, css weight)
     "px": ("departure-mono-regular.woff2", "Departure Mono", 400),  # pixel micro labels
 }
 _ttf = {k: TTFont(os.path.join(FONT_DIR, v[0])) for k, v in FONTS.items()}
+
+
+MIN_CONTRAST = 4.5  # WCAG AA for normal text; applied to all card text
+
+
+def contrast(a, b):
+    """WCAG contrast ratio between two #rrggbb colours."""
+    def lum(h):
+        c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+    hi, lo = sorted((lum(a), lum(b)), reverse=True)
+    return (hi + 0.05) / (lo + 0.05)
 
 
 def measure(s, size, face="gr", spacing=0):
@@ -130,9 +144,13 @@ CSS_ANIM = """
 class Card:
     """A canvas of w x h with a sharp-cornered card inset by PAD (bg=None for a bare heading)."""
 
-    def __init__(self, name, w, h, title, desc, bg=SPACE, border=HAIR, ink=STAR):
+    def __init__(self, name, w, h, title, desc, bg=SPACE, border=HAIR, ink=STAR, ground=None):
+        # ground: what text actually sits on; the card fill, or the page behind a bare (bg=None) card
         self.name, self.w, self.h, self.title, self.desc = name, w, h, title, desc
         self.bg, self.border, self.ink = bg, border, ink
+        self.ground = ground or bg
+        if not self.ground:
+            raise ValueError(f"{name}: a card without a fill needs ground= to check text contrast")
         self.parts, self.chars = [], {k: set() for k in FONTS}
 
     def add(self, s):
@@ -144,6 +162,10 @@ class Card:
     def text(self, x, y, s, size, face="gr", cls="", anchor="start", delay=None, spacing=0):
         if not s:
             return
+        fg = {"mu": MUTED, "ne": NEBULA, "go": GOLD}.get(cls, self.ink)
+        ratio = contrast(fg, self.ground)
+        if ratio < MIN_CONTRAST:  # a real error, not an assert, so `python -O` can't skip it
+            raise ValueError(f"{self.name}: {s!r} is {fg} on {self.ground}, contrast {ratio:.2f}:1 < {MIN_CONTRAST}:1")
         self.chars[face].update(s)
         c = " ".join(filter(None, [f"f-{face}", cls]))
         ls = f' letter-spacing="{spacing:.2f}"' if spacing else ""
@@ -537,7 +559,8 @@ HEADING = "WHAT I'M LAUNCHING"
 def heading(theme):
     # transparent: drawn on GitHub's page, white (#ffffff) or dark (#0d1117)
     ink, acc = (STAR, NEBULA) if theme == "dark" else (INK_L, NEBULA_L)
-    c = Card(f"title-building-{theme}", W, 76, HEADING.capitalize().replace("i'm", "I'm"), "Section heading", bg=None, ink=ink)
+    c = Card(f"title-building-{theme}", W, 76, HEADING.capitalize().replace("i'm", "I'm"), "Section heading", bg=None, ink=ink,
+             ground="#0d1117" if theme == "dark" else "#ffffff")  # GitHub's page backgrounds
     b = 4.7
     c.add(c.anim(sparkle(PAD + 14, 39.5, 6, acc), "rise", b))
     c.text(PAD + 28, 44, HEADING, 13, "mm", delay=b, spacing=2)
