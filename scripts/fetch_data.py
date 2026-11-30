@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Refresh data/github.json (contribution calendar, featured repos, portrait).
+"""Refresh data/github.json (contribution calendar and the repos in the objectives table).
 
 With GITHUB_TOKEN set it uses the GraphQL API (accurate, includes private
 contributions if the token allows). Without one it falls back to GitHub's
 public contributions page plus the REST API, so it also runs on a laptop.
 """
-import base64, datetime as dt, json, os, re, sys, urllib.request
+import datetime as dt, json, os, re, sys, urllib.request
 
 USER = os.environ.get("GH_USER", "yashsrivastavv")
-FEATURED = ["QRIntegrity", "plan-it", "system-design-llds"]  # repo cards, in order
+FEATURED = ["orbyte", "inaura-web", "system-design-llds",  # keep in sync with
+            "llm-business-analytics-chatbot", "QRIntegrity", "Air-Switch"]  # the objectives table in README.md
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 
@@ -75,15 +76,8 @@ def main():
                       "language": r["language"] or "", "stars": r["stargazers_count"],
                       "forks": r["forks_count"], "url": r["html_url"], "pushed": r["pushed_at"][:10]})
 
-    portrait = None
-    try:
-        portrait = "data:image/jpeg;base64," + base64.b64encode(
-            http(user["avatar_url"] + "&s=240", binary=True)).decode()
-    except Exception as e:
-        print("no portrait:", e, file=sys.stderr)
-
     out = {"user": USER, "name": user.get("name") or USER, "generated": dt.date.today().isoformat(),
-           "portrait": portrait, "calendar": cal, "repos": repos}
+           "calendar": cal, "repos": repos}
     path = os.path.join(ROOT, "data", "github.json")
     with open(path, "w") as f:
         json.dump(out, f, separators=(",", ":"))
