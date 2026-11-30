@@ -42,7 +42,7 @@ Grew up on FIFA, GTA and Valorant, and it shows. I like systems where every play
 
 | | objective | in one line |
 |:--|:--|:--|
-| ▶ | [**ORBYTE**](https://github.com/yashsrivastavv/orbyte) | A crew of named Claude Code agents that takes a Jira ticket to a tested PR |
+| ▶ | [**Orbyte**](https://getorbyte.dev) · [repo](https://github.com/yashsrivastavv/orbyte) | A crew of named Claude Code agents that takes a Jira ticket to a tested PR |
 | ✓ | [inaura-web](https://github.com/yashsrivastavv/inaura-web) | Hand-written WebGL site, ~16 KB of JS gzipped |
 | ✓ | [system-design-llds](https://github.com/yashsrivastavv/system-design-llds) | Low-level design problems, worked in Java |
 | ✓ | [llm-business-analytics-chatbot](https://github.com/yashsrivastavv/llm-business-analytics-chatbot) | LLM chatbot that answers from business knowledge |
