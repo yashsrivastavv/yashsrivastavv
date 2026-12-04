@@ -32,9 +32,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <text x="26" y="96" font-size="14" class="b">UTC+5:30 · IST</text>
 <text x="26" y="140" font-size="10" letter-spacing="1.5" class="fa">ACTIVITY PULSE</text>
 <line x1="26" y1="204.5" x2="206" y2="204.5" stroke="#dfdcf2" stroke-dasharray="2 4"/>
-<polyline points="26.0,204.0 42.4,204.0 58.7,204.0 75.1,204.0 91.5,204.0 107.8,203.2 124.2,204.0 140.5,199.3 156.9,197.8 173.3,202.8 189.6,204.0 206.0,158.0" fill="none" stroke="url(#foil)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="26.0,204.0 42.4,204.0 58.7,204.0 75.1,204.0 91.5,204.0 107.8,203.3 124.2,204.0 140.5,199.6 156.9,198.1 173.3,202.9 189.6,203.6 206.0,158.0" fill="none" stroke="url(#foil)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
 <circle class="breathe" cx="206.0" cy="158.0" r="7" fill="none" stroke="#5b4bd6"/><circle cx="206.0" cy="158.0" r="3" fill="#5b4bd6"/>
-<text x="26" y="226" font-size="10" class="mu">last 12 weeks · 151 commits</text>
+<text x="26" y="226" font-size="10" class="mu">last 12 weeks · 159 commits</text>
 <line x1="288.5" y1="56" x2="288.5" y2="238" stroke="#dfdcf2"/>
 <text x="371" y="74" font-size="11" letter-spacing="1" class="mu">SENIOR SOFTWARE ENGINEER · NAUKRI.COM · INDIA</text>
 <text x="371" y="116" font-size="36">yash srivastava</text>
