@@ -26,7 +26,6 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <line x1="0" y1="32" x2="900" y2="32" stroke="#232a3d"/>
 <text x="26" y="21" font-size="10" letter-spacing="1" class="mu">FIG. 02 · THE MAP</text>
 <text x="874" y="21" font-size="10" class="fa" text-anchor="end">last 12 months · one block per day · taller = busier</text>
-<polygon points="42.7,127.1 52.2,127.1 56.5,132.9 47.0,132.9" fill="#1b2133"/>
 <polygon points="55.9,127.1 65.4,127.1 69.7,132.9 60.2,132.9" fill="#1b2133"/>
 <polygon points="69.1,127.1 78.6,127.1 82.9,132.9 73.4,132.9" fill="#1b2133"/>
 <polygon points="82.3,127.1 91.8,127.1 96.1,132.9 86.6,132.9" fill="#1b2133"/>
@@ -84,6 +83,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="725.4,72.7 729.7,78.5 729.7,132.9 725.4,127.1" fill="#6e698c"/>
 <polygon points="720.2,78.5 729.7,78.5 729.7,132.9 720.2,132.9" fill="#9690bf"/>
 <polygon points="715.9,72.7 725.4,72.7 729.7,78.5 720.2,78.5" fill="#c8c0ff"/>
+<polygon points="729.1,127.1 738.6,127.1 742.9,132.9 733.4,132.9" fill="#1b2133"/>
 <polygon points="48.7,135.1 58.2,135.1 62.5,140.9 53.0,140.9" fill="#1b2133"/>
 <polygon points="61.9,135.1 71.4,135.1 75.7,140.9 66.2,140.9" fill="#1b2133"/>
 <polygon points="75.1,135.1 84.6,135.1 88.9,140.9 79.4,140.9" fill="#1b2133"/>
@@ -432,7 +432,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="761.4,166.9 765.7,172.7 765.7,180.9 761.4,175.1" fill="#201c3d"/>
 <polygon points="756.2,172.7 765.7,172.7 765.7,180.9 756.2,180.9" fill="#2c2754"/>
 <polygon points="751.9,166.9 761.4,166.9 765.7,172.7 756.2,172.7" fill="#3b3470"/>
-<circle class="breathe" cx="758.8" cy="169.8" r="9" fill="none" stroke="#a99dff" stroke-width="1.5"/><circle cx="758.8" cy="169.8" r="2.5" fill="#a99dff"/><text x="762.8" y="153.8" font-size="9" class="ac" text-anchor="end">you are here</text>
+<circle class="breathe" cx="736.0" cy="130.0" r="9" fill="none" stroke="#a99dff" stroke-width="1.5"/><circle cx="736.0" cy="130.0" r="2.5" fill="#a99dff"/><text x="740.0" y="114.0" font-size="9" class="ac" text-anchor="end">you are here</text>
 <text x="85.6" y="196.8" font-size="9" class="fa">dec</text>
 <text x="138.4" y="196.8" font-size="9" class="fa">jan</text>
 <text x="191.2" y="196.8" font-size="9" class="fa">feb</text>
@@ -445,6 +445,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <text x="600.4" y="196.8" font-size="9" class="fa">sep</text>
 <text x="653.2" y="196.8" font-size="9" class="fa">oct</text>
 <text x="706.0" y="196.8" font-size="9" class="fa">nov</text>
+<text x="772.0" y="196.8" font-size="9" class="fa">dec</text>
 <text x="26.0" y="262" font-size="9" letter-spacing="1" class="fa">COMMITS</text>
 <text x="26.0" y="284" font-size="15" class="b">168</text>
 <text x="241.0" y="262" font-size="9" letter-spacing="1" class="fa">ACTIVE DAYS</text>
