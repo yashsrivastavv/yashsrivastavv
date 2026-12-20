@@ -32,7 +32,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <text x="26" y="96" font-size="14" class="b">UTC+5:30 · IST</text>
 <text x="26" y="140" font-size="10" letter-spacing="1.5" class="fa">ACTIVITY PULSE</text>
 <line x1="26" y1="204.5" x2="206" y2="204.5" stroke="#dfdcf2" stroke-dasharray="2 4"/>
-<polyline points="26.0,204.0 42.4,204.0 58.7,204.0 75.1,203.0 91.5,204.0 107.8,197.8 124.2,195.2 140.5,203.0 156.9,184.4 173.3,158.0 189.6,182.3 206.0,195.2" fill="none" stroke="url(#foil)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="26.0,204.0 42.4,204.0 58.7,202.6 75.1,204.0 91.5,204.0 107.8,195.9 124.2,192.5 140.5,202.6 156.9,158.0 173.3,162.1 189.6,174.9 206.0,195.2" fill="none" stroke="url(#foil)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
 <circle class="breathe" cx="206.0" cy="195.2" r="7" fill="none" stroke="#5b4bd6"/><circle cx="206.0" cy="195.2" r="3" fill="#5b4bd6"/>
 <text x="26" y="226" font-size="10" class="mu">last 12 weeks · 219 commits</text>
 <line x1="288.5" y1="56" x2="288.5" y2="238" stroke="#dfdcf2"/>
