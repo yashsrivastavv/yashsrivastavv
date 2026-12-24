@@ -280,7 +280,6 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="738.2,144.5 747.7,144.5 747.7,156.9 738.2,156.9" fill="#a29fbc"/>
 <polygon points="733.9,138.7 743.4,138.7 747.7,144.5 738.2,144.5" fill="#d9d4fb"/>
 <polygon points="747.1,151.1 756.6,151.1 760.9,156.9 751.4,156.9" fill="#e6e4f2"/>
-<polygon points="66.7,159.1 76.2,159.1 80.5,164.9 71.0,164.9" fill="#e6e4f2"/>
 <polygon points="79.9,159.1 89.4,159.1 93.7,164.9 84.2,164.9" fill="#e6e4f2"/>
 <polygon points="93.1,159.1 102.6,159.1 106.9,164.9 97.4,164.9" fill="#e6e4f2"/>
 <polygon points="106.3,159.1 115.8,159.1 120.1,164.9 110.6,164.9" fill="#e6e4f2"/>
@@ -340,6 +339,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="749.4,138.3 753.7,144.1 753.7,164.9 749.4,159.1" fill="#443b84"/>
 <polygon points="744.2,144.1 753.7,144.1 753.7,164.9 744.2,164.9" fill="#5d51b4"/>
 <polygon points="739.9,138.3 749.4,138.3 753.7,144.1 744.2,144.1" fill="#7c6cf0"/>
+<polygon points="753.1,159.1 762.6,159.1 766.9,164.9 757.4,164.9" fill="#e6e4f2"/>
 <polygon points="72.7,167.1 82.2,167.1 86.5,172.9 77.0,172.9" fill="#e6e4f2"/>
 <polygon points="85.9,167.1 95.4,167.1 99.7,172.9 90.2,172.9" fill="#e6e4f2"/>
 <polygon points="99.1,167.1 108.6,167.1 112.9,172.9 103.4,172.9" fill="#e6e4f2"/>
@@ -460,7 +460,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="743.0,126.5 752.5,126.5 752.5,180.9 743.0,180.9" fill="#3f349b"/>
 <polygon points="738.7,120.7 748.2,120.7 752.5,126.5 743.0,126.5" fill="#5546cf"/>
 <polygon points="751.9,175.1 761.4,175.1 765.7,180.9 756.2,180.9" fill="#e6e4f2"/>
-<circle class="breathe" cx="754.0" cy="154.0" r="9" fill="none" stroke="#5b4bd6" stroke-width="1.5"/><circle cx="754.0" cy="154.0" r="2.5" fill="#5b4bd6"/><text x="758.0" y="138.0" font-size="9" class="ac" text-anchor="end">you are here</text>
+<circle class="breathe" cx="760.0" cy="162.0" r="9" fill="none" stroke="#5b4bd6" stroke-width="1.5"/><circle cx="760.0" cy="162.0" r="2.5" fill="#5b4bd6"/><text x="764.0" y="146.0" font-size="9" class="ac" text-anchor="end">you are here</text>
 <text x="85.6" y="196.8" font-size="9" class="fa">dec</text>
 <text x="112.0" y="196.8" font-size="9" class="fa">jan</text>
 <text x="164.8" y="196.8" font-size="9" class="fa">feb</text>
