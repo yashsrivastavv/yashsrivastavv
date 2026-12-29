@@ -53,9 +53,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="372.7,127.1 382.2,127.1 386.5,132.9 377.0,132.9" fill="#e6e4f2"/>
 <polygon points="385.9,127.1 395.4,127.1 399.7,132.9 390.2,132.9" fill="#e6e4f2"/>
 <polygon points="399.1,127.1 408.6,127.1 412.9,132.9 403.4,132.9" fill="#e6e4f2"/>
-<polygon points="421.8,114.7 426.1,120.5 426.1,132.9 421.8,127.1" fill="#77748a"/>
-<polygon points="416.6,120.5 426.1,120.5 426.1,132.9 416.6,132.9" fill="#a29fbc"/>
-<polygon points="412.3,114.7 421.8,114.7 426.1,120.5 416.6,120.5" fill="#d9d4fb"/>
+<polygon points="421.8,114.7 426.1,120.5 426.1,132.9 421.8,127.1" fill="#5e5786"/>
+<polygon points="416.6,120.5 426.1,120.5 426.1,132.9 416.6,132.9" fill="#8077b7"/>
+<polygon points="412.3,114.7 421.8,114.7 426.1,120.5 416.6,120.5" fill="#ab9ff5"/>
 <polygon points="425.5,127.1 435.0,127.1 439.3,132.9 429.8,132.9" fill="#e6e4f2"/>
 <polygon points="438.7,127.1 448.2,127.1 452.5,132.9 443.0,132.9" fill="#e6e4f2"/>
 <polygon points="451.9,127.1 461.4,127.1 465.7,132.9 456.2,132.9" fill="#e6e4f2"/>
@@ -69,9 +69,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="557.5,127.1 567.0,127.1 571.3,132.9 561.8,132.9" fill="#e6e4f2"/>
 <polygon points="570.7,127.1 580.2,127.1 584.5,132.9 575.0,132.9" fill="#e6e4f2"/>
 <polygon points="583.9,127.1 593.4,127.1 597.7,132.9 588.2,132.9" fill="#e6e4f2"/>
-<polygon points="606.6,114.7 610.9,120.5 610.9,132.9 606.6,127.1" fill="#77748a"/>
-<polygon points="601.4,120.5 610.9,120.5 610.9,132.9 601.4,132.9" fill="#a29fbc"/>
-<polygon points="597.1,114.7 606.6,114.7 610.9,120.5 601.4,120.5" fill="#d9d4fb"/>
+<polygon points="606.6,114.7 610.9,120.5 610.9,132.9 606.6,127.1" fill="#5e5786"/>
+<polygon points="601.4,120.5 610.9,120.5 610.9,132.9 601.4,132.9" fill="#8077b7"/>
+<polygon points="597.1,114.7 606.6,114.7 610.9,120.5 601.4,120.5" fill="#ab9ff5"/>
 <polygon points="610.3,127.1 619.8,127.1 624.1,132.9 614.6,132.9" fill="#e6e4f2"/>
 <polygon points="623.5,127.1 633.0,127.1 637.3,132.9 627.8,132.9" fill="#e6e4f2"/>
 <polygon points="636.7,127.1 646.2,127.1 650.5,132.9 641.0,132.9" fill="#e6e4f2"/>
@@ -155,8 +155,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="731.4,118.5 735.7,124.3 735.7,140.9 731.4,135.1" fill="#5e5786"/>
 <polygon points="726.2,124.3 735.7,124.3 735.7,140.9 726.2,140.9" fill="#8077b7"/>
 <polygon points="721.9,118.5 731.4,118.5 735.7,124.3 726.2,124.3" fill="#ab9ff5"/>
-<polygon points="735.1,135.1 744.6,135.1 748.9,140.9 739.4,140.9" fill="#e6e4f2"/>
-<polygon points="54.7,143.1 64.2,143.1 68.5,148.9 59.0,148.9" fill="#e6e4f2"/>
+<polygon points="744.6,126.9 748.9,132.7 748.9,140.9 744.6,135.1" fill="#77748a"/>
+<polygon points="739.4,132.7 748.9,132.7 748.9,140.9 739.4,140.9" fill="#a29fbc"/>
+<polygon points="735.1,126.9 744.6,126.9 748.9,132.7 739.4,132.7" fill="#d9d4fb"/>
 <polygon points="67.9,143.1 77.4,143.1 81.7,148.9 72.2,148.9" fill="#e6e4f2"/>
 <polygon points="81.1,143.1 90.6,143.1 94.9,148.9 85.4,148.9" fill="#e6e4f2"/>
 <polygon points="94.3,143.1 103.8,143.1 108.1,148.9 98.6,148.9" fill="#e6e4f2"/>
@@ -220,6 +221,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="737.4,118.1 741.7,123.9 741.7,148.9 737.4,143.1" fill="#443b84"/>
 <polygon points="732.2,123.9 741.7,123.9 741.7,148.9 732.2,148.9" fill="#5d51b4"/>
 <polygon points="727.9,118.1 737.4,118.1 741.7,123.9 732.2,123.9" fill="#7c6cf0"/>
+<polygon points="741.1,143.1 750.6,143.1 754.9,148.9 745.4,148.9" fill="#e6e4f2"/>
 <polygon points="60.7,151.1 70.2,151.1 74.5,156.9 65.0,156.9" fill="#e6e4f2"/>
 <polygon points="73.9,151.1 83.4,151.1 87.7,156.9 78.2,156.9" fill="#e6e4f2"/>
 <polygon points="87.1,151.1 96.6,151.1 100.9,156.9 91.4,156.9" fill="#e6e4f2"/>
@@ -278,9 +280,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="698.6,102.5 708.1,102.5 708.1,156.9 698.6,156.9" fill="#3f349b"/>
 <polygon points="694.3,96.7 703.8,96.7 708.1,102.5 698.6,102.5" fill="#5546cf"/>
 <polygon points="707.5,151.1 717.0,151.1 721.3,156.9 711.8,156.9" fill="#e6e4f2"/>
-<polygon points="730.2,138.7 734.5,144.5 734.5,156.9 730.2,151.1" fill="#77748a"/>
-<polygon points="725.0,144.5 734.5,144.5 734.5,156.9 725.0,156.9" fill="#a29fbc"/>
-<polygon points="720.7,138.7 730.2,138.7 734.5,144.5 725.0,144.5" fill="#d9d4fb"/>
+<polygon points="730.2,138.7 734.5,144.5 734.5,156.9 730.2,151.1" fill="#5e5786"/>
+<polygon points="725.0,144.5 734.5,144.5 734.5,156.9 725.0,156.9" fill="#8077b7"/>
+<polygon points="720.7,138.7 730.2,138.7 734.5,144.5 725.0,144.5" fill="#ab9ff5"/>
 <polygon points="733.9,151.1 743.4,151.1 747.7,156.9 738.2,156.9" fill="#e6e4f2"/>
 <polygon points="66.7,159.1 76.2,159.1 80.5,164.9 71.0,164.9" fill="#e6e4f2"/>
 <polygon points="79.9,159.1 89.4,159.1 93.7,164.9 84.2,164.9" fill="#e6e4f2"/>
@@ -335,9 +337,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="709.8,113.1 714.1,118.9 714.1,164.9 709.8,159.1" fill="#443b84"/>
 <polygon points="704.6,118.9 714.1,118.9 714.1,164.9 704.6,164.9" fill="#5d51b4"/>
 <polygon points="700.3,113.1 709.8,113.1 714.1,118.9 704.6,118.9" fill="#7c6cf0"/>
-<polygon points="723.0,146.7 727.3,152.5 727.3,164.9 723.0,159.1" fill="#77748a"/>
-<polygon points="717.8,152.5 727.3,152.5 727.3,164.9 717.8,164.9" fill="#a29fbc"/>
-<polygon points="713.5,146.7 723.0,146.7 727.3,152.5 717.8,152.5" fill="#d9d4fb"/>
+<polygon points="723.0,146.7 727.3,152.5 727.3,164.9 723.0,159.1" fill="#5e5786"/>
+<polygon points="717.8,152.5 727.3,152.5 727.3,164.9 717.8,164.9" fill="#8077b7"/>
+<polygon points="713.5,146.7 723.0,146.7 727.3,152.5 717.8,152.5" fill="#ab9ff5"/>
 <polygon points="736.2,138.3 740.5,144.1 740.5,164.9 736.2,159.1" fill="#443b84"/>
 <polygon points="731.0,144.1 740.5,144.1 740.5,164.9 731.0,164.9" fill="#5d51b4"/>
 <polygon points="726.7,138.3 736.2,138.3 740.5,144.1 731.0,144.1" fill="#7c6cf0"/>
@@ -425,13 +427,13 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="369.1,175.1 378.6,175.1 382.9,180.9 373.4,180.9" fill="#e6e4f2"/>
 <polygon points="382.3,175.1 391.8,175.1 396.1,180.9 386.6,180.9" fill="#e6e4f2"/>
 <polygon points="395.5,175.1 405.0,175.1 409.3,180.9 399.8,180.9" fill="#e6e4f2"/>
-<polygon points="418.2,162.7 422.5,168.5 422.5,180.9 418.2,175.1" fill="#77748a"/>
-<polygon points="413.0,168.5 422.5,168.5 422.5,180.9 413.0,180.9" fill="#a29fbc"/>
-<polygon points="408.7,162.7 418.2,162.7 422.5,168.5 413.0,168.5" fill="#d9d4fb"/>
+<polygon points="418.2,162.7 422.5,168.5 422.5,180.9 418.2,175.1" fill="#5e5786"/>
+<polygon points="413.0,168.5 422.5,168.5 422.5,180.9 413.0,180.9" fill="#8077b7"/>
+<polygon points="408.7,162.7 418.2,162.7 422.5,168.5 413.0,168.5" fill="#ab9ff5"/>
 <polygon points="421.9,175.1 431.4,175.1 435.7,180.9 426.2,180.9" fill="#e6e4f2"/>
-<polygon points="444.6,162.7 448.9,168.5 448.9,180.9 444.6,175.1" fill="#77748a"/>
-<polygon points="439.4,168.5 448.9,168.5 448.9,180.9 439.4,180.9" fill="#a29fbc"/>
-<polygon points="435.1,162.7 444.6,162.7 448.9,168.5 439.4,168.5" fill="#d9d4fb"/>
+<polygon points="444.6,162.7 448.9,168.5 448.9,180.9 444.6,175.1" fill="#5e5786"/>
+<polygon points="439.4,168.5 448.9,168.5 448.9,180.9 439.4,180.9" fill="#8077b7"/>
+<polygon points="435.1,162.7 444.6,162.7 448.9,168.5 439.4,168.5" fill="#ab9ff5"/>
 <polygon points="448.3,175.1 457.8,175.1 462.1,180.9 452.6,180.9" fill="#e6e4f2"/>
 <polygon points="461.5,175.1 471.0,175.1 475.3,180.9 465.8,180.9" fill="#e6e4f2"/>
 <polygon points="474.7,175.1 484.2,175.1 488.5,180.9 479.0,180.9" fill="#e6e4f2"/>
@@ -466,7 +468,7 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <polygon points="761.4,124.9 765.7,130.7 765.7,180.9 761.4,175.1" fill="#443b84"/>
 <polygon points="756.2,130.7 765.7,130.7 765.7,180.9 756.2,180.9" fill="#5d51b4"/>
 <polygon points="751.9,124.9 761.4,124.9 765.7,130.7 756.2,130.7" fill="#7c6cf0"/>
-<circle class="breathe" cx="742.0" cy="138.0" r="9" fill="none" stroke="#5b4bd6" stroke-width="1.5"/><circle cx="742.0" cy="138.0" r="2.5" fill="#5b4bd6"/><text x="746.0" y="122.0" font-size="9" class="ac" text-anchor="end">you are here</text>
+<circle class="breathe" cx="748.0" cy="146.0" r="9" fill="none" stroke="#5b4bd6" stroke-width="1.5"/><circle cx="748.0" cy="146.0" r="2.5" fill="#5b4bd6"/><text x="752.0" y="130.0" font-size="9" class="ac" text-anchor="end">you are here</text>
 <text x="85.6" y="196.8" font-size="9" class="fa">dec</text>
 <text x="98.8" y="196.8" font-size="9" class="fa">jan</text>
 <text x="151.6" y="196.8" font-size="9" class="fa">feb</text>
@@ -481,9 +483,9 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <text x="666.4" y="196.8" font-size="9" class="fa">nov</text>
 <text x="732.4" y="196.8" font-size="9" class="fa">dec</text>
 <text x="26.0" y="262" font-size="9" letter-spacing="1" class="fa">COMMITS</text>
-<text x="26.0" y="284" font-size="15" class="b">267</text>
+<text x="26.0" y="284" font-size="15" class="b">268</text>
 <text x="241.0" y="262" font-size="9" letter-spacing="1" class="fa">ACTIVE DAYS</text>
-<text x="241.0" y="284" font-size="15" class="b">38</text>
+<text x="241.0" y="284" font-size="15" class="b">39</text>
 <text x="456.0" y="262" font-size="9" letter-spacing="1" class="fa">BUSIEST DAY</text>
 <text x="456.0" y="284" font-size="15" class="b">28 nov · 37</text>
 <text x="671.0" y="262" font-size="9" letter-spacing="1" class="fa">LONGEST STREAK</text>
