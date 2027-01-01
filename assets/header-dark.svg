@@ -32,8 +32,8 @@ text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Me
 <text x="26" y="96" font-size="14" class="b">UTC+5:30 · IST</text>
 <text x="26" y="140" font-size="10" letter-spacing="1.5" class="fa">ACTIVITY PULSE</text>
 <line x1="26" y1="204.5" x2="206" y2="204.5" stroke="#232a3d" stroke-dasharray="2 4"/>
-<polyline points="26.0,204.0 42.4,203.3 58.7,204.0 75.1,199.6 91.5,198.2 107.8,202.9 124.2,204.0 140.5,158.0 156.9,197.1 173.3,189.0 189.6,200.0 206.0,192.7" fill="none" stroke="url(#foil)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-<circle class="breathe" cx="206.0" cy="192.7" r="7" fill="none" stroke="#a99dff"/><circle cx="206.0" cy="192.7" r="3" fill="#a99dff"/>
+<polyline points="26.0,204.0 42.4,203.3 58.7,204.0 75.1,199.6 91.5,198.1 107.8,202.9 124.2,203.6 140.5,158.0 156.9,195.9 173.3,190.0 189.6,199.6 206.0,193.0" fill="none" stroke="url(#foil)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="breathe" cx="206.0" cy="193.0" r="7" fill="none" stroke="#a99dff"/><circle cx="206.0" cy="193.0" r="3" fill="#a99dff"/>
 <text x="26" y="226" font-size="10" class="mu">last 12 weeks · 261 commits</text>
 <line x1="288.5" y1="56" x2="288.5" y2="238" stroke="#232a3d"/>
 <text x="371" y="74" font-size="11" letter-spacing="1" class="mu">SENIOR SOFTWARE ENGINEER · NAUKRI.COM · INDIA</text>
